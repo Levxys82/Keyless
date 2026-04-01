@@ -1,0 +1,123 @@
+# ================================================================
+#   Keyless v2.0.0 - Main Configuration
+#   Bukkit / Spigot / Paper / Purpur | 1.8 - 1.21+
+# ================================================================
+
+# Server Information
+server:
+  name: "SkyWind"
+  discord: "https://discord.gg/skywind"
+  email: "admin@skywind.net"
+
+# ---- Login Mode ----
+# WORLD  → Teleport to the specified world on the same server
+# SERVER → Send to another server via BungeeCord/Velocity
+# DISABLED → Disable teleport (for testing)
+
+login-type: WORLD
+
+# Name of the world to go to in WORLD mode
+world: "lobby"
+
+# BungeeCord server name in SERVER mode
+server-name: "lobby"
+
+# ================================================================
+#   LOGIN WORLD
+# ================================================================
+login-world:
+  # World name (Automatically created if not exists, no VoidGen needed)
+  name: "LoginWorld"
+  # Spawn point
+  spawn:
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+  # Hide player from others before logging in
+  make-invisible: true
+
+# ================================================================
+#   PLAYER PROTECTION (During auth wait)
+# ================================================================
+protection:
+  # Can the player move before logging in? (false = movement disabled)
+  allow-movement: false
+
+  # Can the player look around? (false = head movement disabled)
+  allow-look-around: false
+
+  # List of allowed commands before auth (for non-admin players)
+  # Example: ["/login", "/register", "/help"]
+  allowed-commands: []
+
+# ================================================================
+#   SECURITY
+# ================================================================
+security:
+  # Maximum failed attempts (then kick)
+  max-attempts: 3
+  # Time limit for auth (seconds) — kick on timeout
+  login-timeout: 120
+  # Kick on reaching max attempts?
+  kick-on-max-attempts: true
+  # Password length
+  min-password-length: 3
+  max-password-length: 16
+  # BCrypt cost (4-31, recommended 10-12)
+  bcrypt-cost: 10
+
+# ================================================================
+#   PREMIUM SYSTEM
+# ================================================================
+premium:
+  # Is premium auto-login active?
+  enabled: true
+  # Lock premium accounts against cracked login attempts
+  lock-premium-accounts: true
+  # Should premium detection ONLY work on online-mode servers?
+  # true (recommended): No one is counted as auto-premium on offline/cracked servers
+  # false: Use at your own risk and responsibility
+  only-in-online-mode: true
+  # Automatically login Floodgate (Bedrock/GeyserMC) players
+  floodgate-auto-login: false
+
+# ================================================================
+#   EMAIL (Optional)
+# ================================================================
+email:
+  request-on-register: false
+  required: false
+
+# ================================================================
+#   SOUND EFFECTS
+# ================================================================
+sounds:
+  register-success:
+    enabled: true
+    sound: "ENTITY_GENERIC_EXPLODE"
+    sound-legacy: "EXPLODE"
+    volume: 1.0
+    pitch: 1.2
+
+  login-success:
+    enabled: true
+    sound: "ENTITY_PLAYER_LEVELUP"
+    sound-legacy: "LEVEL_UP"
+    volume: 1.0
+    pitch: 1.0
+
+  wrong-password:
+    enabled: true
+    sound: "ENTITY_VILLAGER_NO"
+    sound-legacy: "VILLAGER_NO"
+    volume: 1.0
+    pitch: 1.0
+
+  timeout:
+    enabled: true
+    sound: "BLOCK_NOTE_BLOCK_BASS"
+    sound-legacy: "NOTE_BASS"
+    volume: 1.0
+    pitch: 0.5

@@ -1,0 +1,121 @@
+# ================================================================
+#   Keyless v2.0.0 - Visual Effect Configuration
+#   Supported effects: TITLE, BOSSBAR, ACTIONBAR, SCOREBOARD, CHAT
+# ================================================================
+
+# ================================================================
+#   TITLE EFFECT (1.8+ supported)
+# ================================================================
+title:
+  # Waiting for login (registered player)
+  login:
+    enabled: true
+    title: "&e&lLogin"
+    subtitle: "&7Please enter your password..."
+    fade-in: 10       # ticks (20 ticks = 1 second)
+    stay: 9999
+    fade-out: 10
+
+  # Waiting for registration
+  register:
+    enabled: true
+    title: "&a&lRegister"
+    subtitle: "&7Please enter your password..."
+    fade-in: 10
+    stay: 9999
+    fade-out: 10
+
+  # Registration successful
+  register-success:
+    enabled: true
+    title: "&a&lWelcome!"
+    subtitle: "&7Registration successful, redirecting..."
+    fade-in: 10
+    stay: 60
+    fade-out: 20
+
+  # Login successful
+  login-success:
+    enabled: true
+    title: "&a&lSuccess!"
+    subtitle: "&7Login successful, redirecting..."
+    fade-in: 10
+    stay: 60
+    fade-out: 20
+
+  # Wrong password
+  wrong-password:
+    enabled: true
+    title: "&c&lError!"
+    subtitle: "&7Wrong password. Attempts left: &e{attempts}"
+    fade-in: 5
+    stay: 40
+    fade-out: 10
+
+# ================================================================
+#   BOSSBAR EFFECT (1.9+ supported, disabled in 1.8)
+# ================================================================
+bossbar:
+  enabled: true
+  # BossBar text while waiting for auth ({time} = seconds left)
+  text: "&b⏱ &7Time left: &e{time} &7seconds"
+  # Color: BLUE, GREEN, PINK, PURPLE, RED, WHITE, YELLOW
+  color: "BLUE"
+  # Style: SOLID, SEGMENTED_6, SEGMENTED_10, SEGMENTED_12, SEGMENTED_20
+  style: "SOLID"
+
+# ================================================================
+#   ACTIONBAR EFFECT (1.9+ supported)
+# ================================================================
+actionbar:
+  enabled: false
+  # Shown every second while waiting
+  login-waiting: "&e⚡ &7Type your password in chat! &e⚡"
+  register-waiting: "&a✎ &7Set a new password! &a✎"
+  # Countdown actionbar ({time} = seconds)
+  timer-text: "&7Remaining: &e{time}s"
+
+# ================================================================
+#   SCOREBOARD EFFECT (1.8+ supported)
+# ================================================================
+scoreboard:
+  enabled: false
+  # Scoreboard title
+  title: "&b&lKeyless Auth"
+  # Lines (Top to bottom, use "" for empty lines)
+  lines-login:
+    - "&7"
+    - " &fServer: &b{server}"
+    - "&7"
+    - " &7Welcome,"
+    - " &f{player}"
+    - "&7"
+    - " &7Status:"
+    - " &eWaiting for Login"
+    - "&7"
+    - " &7Time Left:"
+    - " &e{time} seconds"
+    - "&7"
+
+  lines-register:
+    - "&7"
+    - " &fServer: &b{server}"
+    - "&7"
+    - " &7Welcome,"
+    - " &f{player}"
+    - "&7"
+    - " &7Status:"
+    - " &aWaiting for Register"
+    - "&7"
+    - " &7Time Left:"
+    - " &e{time} seconds"
+    - "&7"
+
+# ================================================================
+#   CHAT FORMAT (For authenticated players)
+#   This section will be fully enabled in future versions
+# ================================================================
+chat-format:
+  enabled: false
+  # {player} = player name, {message} = message
+  format: "&7[&f{player}&7] &f{message}"

@@ -1,0 +1,31 @@
+name: Keyless
+version: '${project.version}'
+main: dev.keyless.KeylessPlugin
+api-version: '1.13'
+description: Universal Chat-Based Auth Plugin - Bukkit/Spigot/Paper/Purpur 1.8-1.21+
+authors: [KeylessDev]
+website: https://github.com/Levxys82/keyless
+softdepend: []
+
+commands:
+  keyless:
+    description: Main command for Keyless plugin
+    usage: /keyless <reload|menu|info>
+    permission: keyless.admin
+    aliases: [kl, auth]
+  keylessadmin:
+    description: Administrative commands for Keyless
+    usage: /keylessadmin <unregister|forcelogin|setpassword|info|lock|unlock|setpremium|setcracked> <player> [arg]
+    permission: keyless.admin
+    aliases: [kaadmin]
+
+permissions:
+  keyless.admin:
+    description: Allows full access to Keyless admin features
+    default: op
+  keyless.bypass:
+    description: Skip the authentication requirement (Bypass)
+    default: false
+  keyless.premium.bypass:
+    description: Bypass the premium account lock
+    default: op

@@ -1,0 +1,66 @@
+# ================================================================
+#   Keyless v2.0.0 - Message Configuration
+#   Color codes: Using & symbol (&a &b &c &e &f &l &n &o etc.)
+#   Variables: {player}, {min}, {max}, {attempts}, {time}
+# ================================================================
+
+prefix: "&8[&bKeyless&8] &r"
+
+# ---- General ----
+welcome: "&7Welcome, &b{player}&7!"
+no-permission: "&cYou do not have permission!"
+player-not-found: "&cPlayer not found: &e{player}"
+already-logged-in: "&cYou are already logged in!"
+plugin-reloaded: "&aPlugin successfully reloaded!"
+
+# ---- Register ----
+register-prompt: "&7This account is not registered. &bType your password &7to register..."
+register-confirm-prompt: "&aGreat! &7Please &btype your password again &7to confirm..."
+register-email-prompt: "&7Password confirmed! Now &btype your email address&7..."
+register-email-skip: "&7(Type &eskip &7if you don't want to provide an email)"
+register-success: "&aRegistration successful! &7Redirecting to the lobby..."
+register-password-mismatch: "&cPasswords do not match! &7Please try again."
+register-password-too-short: "&cPassword too short! &7Minimum &e{min} &7characters required."
+register-password-too-long: "&cPassword too long! &7Maximum &e{max} &7characters allowed."
+register-password-invalid: "&cPassword contains invalid characters!"
+
+# ---- Login ----
+login-prompt: "&7Please &btype your password &7to login..."
+login-success: "&aLogin successful! &7Redirecting to the lobby..."
+login-wrong-password: "&cWrong password! &7Remaining attempts: &e{attempts}"
+login-timeout: "&cTime is up! &7You have been kicked from the server."
+login-kick-max-attempts: "&cToo many failed attempts!\n&7You have been kicked from the server."
+
+# ---- Premium ----
+premium-auto-login: "&aPremium account verified. &7Logging in automatically..."
+premium-locked-1: "&cThis account is locked as &b\"Premium\"&c."
+premium-locked-2: "&7If you own this account, please contact the staff:"
+premium-locked-discord: "  &b>> &fDiscord: &a{discord}"
+premium-locked-email: "  &b>> &fEmail: &a{email}"
+premium-locked-kick: "&cPremium Account Lock\n&7This account is locked as premium.\n&7Discord: {discord}"
+
+# ---- Admin ----
+admin-player-unregistered: "&aPlayer registration deleted: &e{player}"
+admin-player-not-registered: "&cPlayer is not registered: &e{player}"
+admin-password-changed: "&aPassword successfully changed: &e{player}"
+admin-force-login: "&aPlayer was forced to login: &e{player}"
+admin-force-login-notify: "&aYou have been logged in by an administrator."
+admin-account-locked: "&aAccount locked: &e{player}"
+admin-account-unlocked: "&aAccount unlocked: &e{player}"
+admin-set-premium: "&aAccount marked as &bPremium&a: &e{player}"
+admin-set-cracked: "&aAccount marked as &7Cracked&a: &e{player}"
+admin-info-header: "&b======= &f{player} &b======="
+admin-info-uuid: "&7UUID: &f{uuid}"
+admin-info-type: "&7Type: &f{type}"
+admin-info-locked: "&7Locked: {locked}"
+admin-info-email: "&7Email: &f{email}"
+admin-info-ip: "&7Last IP: &f{ip}"
+admin-info-registered: "&7Register date: &f{date}"
+admin-info-last-login: "&7Last login: &f{date}"
+admin-info-online: "&7Online: {status}"
+admin-info-auth-status: "&7Auth status: {status}"
+admin-info-footer: "&b========================="
+
+# ---- Error ----
+lobby-world-not-found: "&cLobby world not found: &e{world}"
+login-world-not-found: "&cLogin world could not be loaded! Please contact an administrator."
